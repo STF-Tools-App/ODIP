@@ -1,4 +1,4 @@
-# 🧾 Receipt Manager
+# 🧾 ODIP - Outlook Data Ingestion Pipeline
 
 Ứng dụng desktop hỗ trợ:
 
